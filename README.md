@@ -8,7 +8,7 @@ A fast 2D parkour runner. Sprint across neon rooftops, build your deck mid-run a
 
 | Platform | File |
 |---|---|
-| **Android** | [**Velocity.apk**](https://github.com/canyetiskin/Velocity-Game/releases/latest/download/Velocity.apk) |
+| **Android** | [**Velocity.apk**](https://github.com/canyetiskin/Velocity-Game/releases/latest/download/Velocity2.0.apk) |
 | **Windows** | [**Velocity-Windows.zip**](https://github.com/canyetiskin/Velocity-Game/releases/latest/download/Velocity-Windows.zip) |
 
 All versions are on the [Releases](https://github.com/canyetiskin/Velocity-Game/releases) page.
