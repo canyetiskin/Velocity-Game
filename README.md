@@ -2,7 +2,7 @@
 
 A 2D rooftop runner that now plays your music. Run from the city to the planets, or load your own songs and run a level built from their beat.
 
-![Velocity](docs/cover.png)
+![Velocity gameplay](docs/gameplay.gif)
 
 ## Download
 
